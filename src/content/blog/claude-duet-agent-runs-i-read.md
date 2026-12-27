@@ -3,6 +3,8 @@ title: "Claude Duet 會自己開 Claude Code，計畫還是要我先讀"
 pubDate: "2026-12-15"
 tags: ["marsdawn", "ai", "notes"]
 draft: false
+description: "主動式 agent 交回 plan 和 report 之後，人要先讀計畫、看證據，不能只看摘要。"
+image: "/images/og/claude-duet-agent-runs-i-read.png"
 ---
 Claude Duet 在 12 月 10 日取消候補名單。台灣的 Pro、Max、Ultra 訂閱者可以直接用，Team 方案 12 月 17 日起預設開啟。
 
