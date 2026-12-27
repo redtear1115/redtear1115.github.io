@@ -15,12 +15,21 @@ for (const post of posts) {
   byMonth.get(key)!.push(post);
 }
 const months = [...byMonth.entries()].sort((a, b) => (a[0] < b[0] ? 1 : -1));
+const PINNED = ['comprehension-debt','replace-legacy-system','pay-once-no-subscription','how-to-open-md-files','markdown-to-pdf-mac','claude-duet-agent-runs-i-read'];
+const pinned = PINNED.flatMap((s) => posts.filter((p) => p.slug === s));
 ---
 <BaseLayout title="Blog — Southern Light" description="All posts.">
   <header class="page-head">
     <p class="eyebrow">// archive</p>
     <h1>All posts <span class="page-count">{posts.length}</span></h1>
   </header>
+
+  {pinned.length > 0 && (
+    <section class="archive-group" aria-labelledby="pinned">
+      <h2 class="archive-heading" id="pinned"><span class="archive-month">先讀這幾篇</span></h2>
+      <ul class="post-list">{pinned.map((post) => <PostCard post={post} fullDate />)}</ul>
+    </section>
+  )}
 
   <nav class="month-jump" aria-label="跳到月份">
     {months.map(([month, monthPosts]) => (
