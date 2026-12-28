@@ -1,8 +1,10 @@
 ---
 title: "有些工具，不該收月費"
-pubDate: "2026-12-25"
+pubDate: "2026-12-28"
 tags: ["marsdawn", "indie-dev", "notes"]
 draft: false
+description: "先問它有沒有在幫你跑伺服器。有，月費合理；沒有，只讀你自己的檔案，買一次就好。"
+image: "/images/og/pay-once-no-subscription.png"
 ---
 打開信用卡帳單，音樂、雲端空間、筆記軟體、AI 工具，每個月固定扣幾筆。每一筆都不大，加起來就不小了，而且很多是「這個月根本沒打開」的那種。
 
