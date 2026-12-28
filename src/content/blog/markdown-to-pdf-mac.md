@@ -4,7 +4,6 @@ pubDate: "2026-12-20"
 tags: ["marsdawn", "notes"]
 draft: false
 description: "列印存 PDF、pandoc 一行指令、還是先讀完再匯出，三種情況我這樣選。"
-image: "/images/og/markdown-to-pdf-mac.png"
 ---
 agent 交回來的 plan 和 report 都是 Markdown。我自己讀沒問題，要給別人看的時候，常常要轉成 PDF。不是每個人都有 Markdown 閱讀器，但每個人都能開 PDF。
 

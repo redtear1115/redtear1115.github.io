@@ -4,7 +4,6 @@ pubDate: "2026-12-16"
 tags: ["marsdawn", "notes"]
 draft: false
 description: "Mac 上開 Markdown 的幾種方法，還有 CLAUDE.md 當索引用、逐步打開文件的做法。"
-image: "/images/og/how-to-open-md-files.png"
 ---
 .md 是 Markdown 檔，純文字。Mac 上點兩下，通常會用文字編輯打開，看到的是原始碼：井字號、星號、連結的括號都在。
 

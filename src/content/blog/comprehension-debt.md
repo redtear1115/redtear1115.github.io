@@ -4,7 +4,6 @@ pubDate: "2026-12-17"
 tags: ["marsdawn", "ai", "notes"]
 draft: false
 description: "AI 產出跑在前面，理解留在原地。怎麼知道自己欠債了，我現在這樣守住讀的時間。"
-image: "/images/og/comprehension-debt.png"
 ---
 前幾天寫 Claude Duet 那篇，我提了一句 comprehension debt，理解債。這篇把這個詞講清楚。
 
