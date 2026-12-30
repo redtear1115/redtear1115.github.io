@@ -1,8 +1,9 @@
 ---
 title: "如何替代掉你正在使用的資訊系統"
-pubDate: "2026-12-26"
+pubDate: "2026-12-30"
 tags: ["architecture", "refactoring", "notes"]
 draft: false
+description: "不重寫。先拆上下游，流量最高的三條並行跑、回寫舊系統，架構設計等 80% 上線後再說。"
 ---
 替代一個正在使用的資訊系統，我不會先重寫一套新的。
 
